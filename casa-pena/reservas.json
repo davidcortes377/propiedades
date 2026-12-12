@@ -1,7 +1,6 @@
 {
   "_instrucciones": "Archivo generado automáticamente cada hora desde el calendario de Airbnb. No lo edites a mano: agrega las reservas que no vienen de Airbnb en reservas-manuales.json.",
   "reservas": [
-    {"entrada": "2026-12-11", "salida": "2026-12-12"},
     {"entrada": "2026-12-12", "salida": "2026-12-13"},
     {"entrada": "2026-12-17", "salida": "2026-12-21"},
     {"entrada": "2026-12-21", "salida": "2026-12-22"},
